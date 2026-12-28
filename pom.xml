@@ -24,8 +24,8 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
     <!-- Latest stable releases on Maven Central, checked 2026-11-02. -->
-    <jdt.version>3.47.0</jdt.version>
-    <mcp.version>2.2.0</mcp.version>
+    <jdt.version>3.48.0</jdt.version>
+    <mcp.version>2.2.1</mcp.version>
     <junit.version>6.1.3</junit.version>
 
     <!-- The jar's Implementation-Version, which Server.version() reports; the release
@@ -62,7 +62,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
       </plugin>
 
       <plugin>
@@ -83,7 +83,7 @@
       <plugin>
         <groupId>com.diffplug.spotless</groupId>
         <artifactId>spotless-maven-plugin</artifactId>
-        <version>3.11.0</version>
+        <version>3.12.0</version>
         <configuration>
           <java>
             <googleJavaFormat>
